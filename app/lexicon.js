@@ -18,6 +18,7 @@ return {
   "alèji": L("allergic", ["allergic"]),
   "Ameriken": L("an American (a man)", ["american"]),
   "Amerikèn": L("an American (a woman)", ["american"]),
+  "Amerikèn": L("an American (a woman)", ["american"]),
   "amize": L("to have fun", ["fun"]),
   "amèn": L("amen", ["amen"]),
   "an": L("in, to (a country, a language); the; year", ["in", "to", "the", "years", "thirty", "twenty", "six"]),

@@ -76,6 +76,8 @@ window.SENTENCES = [
     ['ki kote manman ou rete?', null, 'Where does your mother live?'],
     ['papa mwen se Ayisyen', null, 'My father is Haitian.'],
     ['mwen gen ven an', null, 'I\'m twenty.'],
+    ['èske ou se {>Ameriken|Amerikèn}?', null, 'Are you American?'],
+    ['èske ou se {>etidyan|etidyant}?', null, 'Are you a student?'],
   ] },
   { unit: 'family', items: [
     ['sè mwen rele Mari', null, 'My sister\'s name is Mari.'],

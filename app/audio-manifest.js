@@ -2189,9 +2189,13 @@ window.AUDIO = {
  "èske ou konprann?": "9d00e8f83c",
  "èske ou pale angle?": "ec0049f39d",
  "èske ou pale kreyòl?": "fcdac7b13c",
+ "èske ou se Ameriken?": "7fab4b6121",
+ "èske ou se Amerikèn?": "99746a86ba",
  "èske ou se Ayisyen?": "8fa9650edd",
  "èske ou se Ayisyèn?": "34a6ddd92e",
+ "èske ou se etidyan?": "18d30bddb2",
+ "èske ou se etidyant?": "7b21d1f6ff",
  "èske ou vle dlo?": "f58c091a35"
 };
 // Every file the offline download fetches, both voices, in bytes.
-window.AUDIO_BYTES = 56423424;
+window.AUDIO_BYTES = 56558664;
