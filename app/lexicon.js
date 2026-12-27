@@ -494,3 +494,20 @@ return {
   "èske": L("makes a yes or no question", ["do", "is", "are", "can"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "sòti": { en: "exit; go out", match: ["exit"] },
+  "padon": { en: "sorry, pardon", match: ["sorry"] },
+  "tanpri": { en: "please", match: ["please"] },
+  "ze": { en: "eggs", match: ["eggs"] },
+  "kilo": { en: "a kilo", match: ["a kilo"] },
+  "tomat": { en: "tomatoes", match: ["tomatoes"] },
+  "mize": { en: "a museum", match: ["museum"] },
+  "otèl": { en: "a hotel", match: ["hotel"] },
+  "cheri": { en: "dear, darling", match: ["dear"] },
+  "Woz": { en: "Woz (a name, like Rose)", match: ["woz"] },
+  "enkyè": { en: "worried", match: ["worried"] },
+  "mesye": { en: "a man, a gentleman; sir", match: ["a man"] },
+  "alafen": { en: "in the end", match: ["in the end"] },
+});

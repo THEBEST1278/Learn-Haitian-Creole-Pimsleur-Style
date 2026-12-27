@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 741 recorded so far.
+For a man: these are the forms a man says. 0 of 757 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -941,3 +941,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `19ecfc2646` | byen | byehN | example for y: well, fine |  |
 | `4739319abf` | gen | gehN | name of g (letter) |  |
 | `b8701cfe0f` | gade | gah-day | example for g: to look |  |
+
+## Short texts
+
+| File name | Haitian Creole | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `593ae963d0` | louvri | loo-vree | Signs in town: Open |  |
+| `94e1865b8a` | fèmen jodi a | feh-mehN zhoh-dee ah | Signs in town: Closed today |  |
+| `c0351b580d` | sòti | saw-tee | Signs in town: Exit |  |
+| `5eb7134ef0` | twalèt | twah-leht | Signs in town: Toilet |  |
+| `31b3c1e00c` | famasi | fah-mah-see | Signs in town: Pharmacy |  |
+| `b38b0e55cd` | alo! padon, mwen an reta. | ah-loh! pah-dohN, mwehN ahN ray-tah. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `636a67c71a` | lapli ap tonbe anpil. | lah-plee ahp tohN-bay ahN-peel. | A friend who's late: It's raining a lot. |  |
+| `0c8edee7bd` | mwen nan bis la. | mwehN nahN bees lah. | A friend who's late: I'm on the bus. |  |
+| `6cef920db2` | mwen pral nan kafe a nan dis minit. | mwehN prahl nahN kah-fay ah nahN dees mee-neet. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `286d95a415` | mwen grangou anpil! n'a wè pita! | mwehN grahN-goo ahN-peel! nah weh pee-tah! | A friend who's late: I'm very hungry! See you soon! |  |
+| `69ef9f0e65` | yon jou, Woz te ale nan mache a. | yohN zhoo, wohz tay ah-lay nahN mah-shay ah. | The lost wallet: One day Woz went to the market. |  |
+| `4a6a64fd5b` | toudenkou li di: "kote bous mwen?" | too-dehN-koo lee dee: "koh-tay boos mwehN?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `ddbf1c1526` | li te enkyè anpil. | lee tay ehN-kyeh ahN-peel. | The lost wallet: She was very worried. |  |
+| `f3cda56d6f` | yon mesye di: "se bous ou sa?" | yohN may-syay dee: "say boos oo sah?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `3681839212` | "wi! mèsi!" Woz di. | "wee! meh-see!" wohz dee. | The lost wallet: “Yes! Thank you!” said Woz. |  |
+| `3e828a65c5` | alafen li te kontan. "mèsi Bondye!" | ah-lah-fehN lee tay kohN-tahN. "meh-see bohN-dyay!" | The lost wallet: In the end she was happy. “Thank God!” |  |

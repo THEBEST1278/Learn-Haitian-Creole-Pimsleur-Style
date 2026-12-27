@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 741 recorded so far.
+For a woman: these are the forms a woman says. 0 of 774 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -941,3 +941,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `19ecfc2646` | byen | byehN | example for y: well, fine |  |
 | `4739319abf` | gen | gehN | name of g (letter) |  |
 | `b8701cfe0f` | gade | gah-day | example for g: to look |  |
+
+## Short texts
+
+| File name | Haitian Creole | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `593ae963d0` | louvri | loo-vree | Signs in town: Open |  |
+| `94e1865b8a` | fèmen jodi a | feh-mehN zhoh-dee ah | Signs in town: Closed today |  |
+| `c0351b580d` | sòti | saw-tee | Signs in town: Exit |  |
+| `5eb7134ef0` | twalèt | twah-leht | Signs in town: Toilet |  |
+| `31b3c1e00c` | famasi | fah-mah-see | Signs in town: Pharmacy |  |
+| `a0bfafd471` | bonjou! mwen rele Mari. | bohN-zhoo! mwehN ray-lay mah-ree. | Mari introduces herself: Hello! My name is Mari. |  |
+| `146e260d73` | mwen rete Pòtoprens. | mwehN ray-tay paw-toh-prehNs. | Mari introduces herself: I live in Port-au-Prince. |  |
+| `e981b88203` | mwen gen trant an, epi mwen se pwofesè. | mwehN gehN trahNt ahN, ay-pee mwehN say pwoh-fay-seh. | Mari introduces herself: I'm thirty, and I'm a teacher. |  |
+| `d90e102428` | mwen marye, epi mwen gen de pitit. | mwehN mah-ryay, ay-pee mwehN gehN day pee-teet. | Mari introduces herself: I'm married and I have two children. |  |
+| `5ee4f142c0` | mwen renmen mizik. | mwehN rehN-mehN mee-zeek. | Mari introduces herself: I like music. |  |
+| `543c2a7ee7` | ale nan mache a, tanpri. | ah-lay nahN mah-shay ah, tahN-pree. | A shopping list: Please go to the market. |  |
+| `dbf4897fde` | nou bezwen pen, lèt ak ze. | noo bay-zwehN pehN, leht ahk zay. | A shopping list: We need bread, milk and eggs. |  |
+| `5e0b665be5` | epi yon kilo tomat. | ay-pee yohN kee-loh toh-maht. | A shopping list: And a kilo of tomatoes. |  |
+| `abf816122b` | pa achte pwason: li twò chè. | pah ahsh-tay pwah-sohN: lee twaw sheh. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `d2b95dffb2` | mèsi! n'a wè aswè a. | meh-see! nah weh ah-sweh ah. | A shopping list: Thank you! See you this evening. |  |
+| `2678dc9bf5` | alo! kounye a mwen Jakmèl. | ah-loh! koo-nyay ah mwehN zhahk-mehl. | A message from Jacmel: Hi! I'm in Jacmel now. |  |
+| `cec3481b28` | se premye fwa mwen isit la, epi li bèl anpil. | say pray-myay fwah mwehN ee-seet lah, ay-pee lee behl ahN-peel. | A message from Jacmel: This is my first time here, and it's very beautiful. |  |
+| `eaf4d397c2` | yè mwen te ale nan mize a. | yeh mwehN tay ah-lay nahN mee-zay ah. | A message from Jacmel: Yesterday I went to the museum. |  |
+| `d16e94c4a5` | manje a gou anpil, epi li bon mache. | mahN-zhay ah goo ahN-peel, ay-pee lee bohN mah-shay. | A message from Jacmel: The food is very good, and it's cheap. |  |
+| `be8c43a5f1` | demen lapli pral tonbe, kidonk mwen rete nan otèl la. | day-mehN lah-plee prahl tohN-bay, kee-dohNk mwehN ray-tay nahN oh-tehl lah. | A message from Jacmel: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `9be2592aad` | mwen sonje ou! | mwehN sohN-zhay oo! | A message from Jacmel: I miss you! |  |
+| `25278ae8ff` | bonjou, cheri! kijan ou ye jodi a? | bohN-zhoo, shay-ree! kee-zhahN oo yay zhoh-dee ah? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `70868fcbd5` | manman ou di ou gen lafyèv. | mahN-mahN oo dee oo gehN lah-fyehv. | A message from Grandma: Your mum says you have a fever. |  |
+| `21922f9709` | bwè te epi dòmi anpil. | bweh tay ay-pee daw-mee ahN-peel. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `1718a559b0` | pa ale travay demen. | pah ah-lay trah-vahy day-mehN. | A message from Grandma: Don't go to work tomorrow. |  |
+| `0b10f40a00` | m'ap priye pou ou. | mahp pree-yay poo oo. | A message from Grandma: I'm praying for you. |  |
+| `f25460dd33` | geri vit! Bondye beni ou! | gay-ree veet! bohN-dyay bay-nee oo! | A message from Grandma: Get well soon. God bless you! |  |
+| `69ef9f0e65` | yon jou, Woz te ale nan mache a. | yohN zhoo, wohz tay ah-lay nahN mah-shay ah. | The lost wallet: One day Woz went to the market. |  |
+| `4a6a64fd5b` | toudenkou li di: "kote bous mwen?" | too-dehN-koo lee dee: "koh-tay boos mwehN?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `ddbf1c1526` | li te enkyè anpil. | lee tay ehN-kyeh ahN-peel. | The lost wallet: She was very worried. |  |
+| `f3cda56d6f` | yon mesye di: "se bous ou sa?" | yohN may-syay dee: "say boos oo sah?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `3681839212` | "wi! mèsi!" Woz di. | "wee! meh-see!" wohz dee. | The lost wallet: “Yes! Thank you!” said Woz. |  |
+| `3e828a65c5` | alafen li te kontan. "mèsi Bondye!" | ah-lah-fehN lee tay kohN-tahN. "meh-see bohN-dyay!" | The lost wallet: In the end she was happy. “Thank God!” |  |
