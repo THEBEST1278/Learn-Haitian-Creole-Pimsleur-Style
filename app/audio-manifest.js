@@ -2198,4 +2198,4 @@ window.AUDIO = {
  "èske ou vle dlo?": "f58c091a35"
 };
 // Every file the offline download fetches, both voices, in bytes.
-window.AUDIO_BYTES = 56558664;
+window.AUDIO_BYTES = 56564424;
