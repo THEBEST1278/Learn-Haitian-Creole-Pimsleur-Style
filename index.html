@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Learn Haitian Creole by Ear</title>
   <meta name="description" content="Free audio-first Haitian Creole course: listen, recall out loud, and review with spaced repetition. No reading required.">
-  <link rel="stylesheet" href="app/style.css?v=5">
+  <link rel="stylesheet" href="app/style.css?v=6">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#ffc72c">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -80,6 +80,7 @@
           <button id="startNew">New words only</button>
         </div>
         <p id="estimate" class="muted small center"></p>
+        <p id="forecast" class="muted small center"></p>
         <!-- Today: what to do next, in order, so the app never asks "where do I start?" -->
         <div id="today" class="card today">
           <div class="today-head">
@@ -180,6 +181,7 @@
           <button id="startLettersNew">New letters only</button>
         </div>
         <p id="lettersEstimate" class="muted small center"></p>
+        <p id="lettersForecast" class="muted small center"></p>
         <p class="muted small">You know the alphabet already, and Creole is written exactly as it is said: every letter counts, and each spelling has one sound. Each spelling pops up big while you hear it in a key word, with what to do with your mouth. Two cards each: <i>How do you say this?</i> for reading, <i>Which spelling makes this sound?</i> for writing. Turn on <b>Auto</b> to listen hands-free. The seven vowels come first (<span lang="ht">a</span>, <span lang="ht">i</span>, <span lang="ht">ou</span>, <span lang="ht">e</span>, <span lang="ht">è</span>, <span lang="ht">o</span>, <span lang="ht">ò</span>), then the vowels said through the nose (<span lang="ht">an</span>, <span lang="ht">en</span>, <span lang="ht">on</span>), then the spellings that sound different from English (<span lang="ht">ch</span>, <span lang="ht">j</span>, <span lang="ht">r</span>, <span lang="ht">g</span>…). <b>Read</b> gives you phrases you already know by ear, to read aloud. There is also a <a href="printables/alphabet.html">printable chart</a>.</p>
 
         <h2 class="card-title section-title">All letters</h2>
@@ -269,6 +271,24 @@
         <p class="small">Sentences you have never heard, built from words you know. Listen, then pick the meaning. They are not in the lessons, so you have to understand them, not remember them.</p>
         <p id="sentenceStats" class="muted small"></p>
         <button id="startSentences" class="primary wide-btn">▶&nbsp; Start · 10 sentences</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Build the sentence</h2>
+        <p class="small">You see the meaning. Say it out loud, then put the words in order; two of them don't belong. Tap a word to hear it.</p>
+        <p id="sentenceBuildStats" class="muted small"></p>
+        <button id="startSentenceBuild" class="primary wide-btn">▶&nbsp; Start · 8 sentences</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Fill in the blank</h2>
+        <p class="small">A sentence with one word missing, and its meaning. Pick the word that fits.</p>
+        <p id="clozeStats" class="muted small"></p>
+        <button id="startCloze" class="primary wide-btn">▶&nbsp; Start · 10 sentences</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Write what you hear</h2>
+        <p class="small">Dictation. A sentence plays with nothing on the screen. Put it together word by word; tap the circle to hear it again as often as you like.</p>
+        <p id="dictationStats" class="muted small"></p>
+        <button id="startDictation" class="primary wide-btn">▶&nbsp; Start · 8 sentences</button>
       </div>
     </section>
 
@@ -371,7 +391,7 @@
           <p class="small"><b>Words</b> is audio flashcards with spaced repetition. Every phrase has two cards: <i>What does this mean?</i> trains your ear, <i>How do you say…?</i> trains your mouth. Each card comes back just before you'd forget it. Rate it Again, Good or Easy; <b>Auto</b> hides the buttons, marks everything OK and keeps going. <b>I know this</b> skips a phrase for a week. <b>Learn</b> next to a unit in the list starts that unit now (and the daily Start carries on with it); <b>Replay</b> runs a finished unit again as practice, without changing when its words come back.</p>
           <p class="small"><b>Him or her?</b> Creole has one word, <span lang="ht">li</span>, for he, she and it, and almost nothing changes for men and women. The exceptions are a few words for people: <span lang="ht">etidyan</span> or <span lang="ht">etidyant</span>, <span lang="ht">Ayisyen</span> or <span lang="ht">Ayisyèn</span>. The course teaches your own forms (I speak as, in Settings) and the forms for the person you're talking to (I'm talking to). When a phrase depends on the listener, the question says so: <i>are you Haitian? (to a woman)</i>.</p>
           <p class="small"><b>Letters</b> teaches how Creole uses the letters you already know: the seven vowels, the vowels said through the nose (an, en, on), and the spellings that sound different from English (ch, j, r, w, y, g, s). <b>Letters › Sounds</b> is quick flashcards for them. <b>Letters › Read</b> shows phrases you already know by ear, written, to read aloud.</p>
-          <p class="small"><b>Listen</b> is practice the app marks for you. <i>To him or to her?</i> plays a phrase and asks who it is said to. <i>Tricky sounds</i> plays one of two words that sound alike to an English ear. <i>New sentences</i> plays a sentence you have never heard, made from words you know, and asks what it means.</p>
+          <p class="small"><b>Listen</b> is practice the app marks for you. <i>To him or to her?</i> plays a phrase and asks who it is said to. <i>Tricky sounds</i> plays one of two words that sound alike to an English ear. <i>New sentences</i> plays a sentence you have never heard, made from words you know, and asks what it means. The same sentences come back in three more drills: <i>Build the sentence</i> gives you the meaning and you put the words in order, <i>Fill in the blank</i> asks for the missing word, and <i>Write what you hear</i> is dictation.</p>
           <p class="small"><b>Words › Families</b> shows the pieces words are built from: ki- in the question words, -syon for -tion, and the short forms m'ap, w'ap, n'ap.</p>
           <p class="small"><b>Song</b> teaches a song line by line, by ear, then links to it sung. A song's key words also join Words.</p>
           <p class="small"><b>Talk</b> is a Pimsleur-style lesson for each unit, about 20–30 minutes, no buttons needed:</p>
@@ -395,7 +415,7 @@
           </ul>
           <h3 class="card-title" style="margin-top:12px">The voices</h3>
           <p class="small">Pyè's voice is Meta's open MMS speech model for Haitian Creole (<a href="https://huggingface.co/facebook/mms-tts-hat" target="_blank" rel="noopener">facebook/mms-tts-hat</a>, CC BY-NC 4.0, for non-commercial use), and Mari's is the same voice raised in pitch. It is a computer: it can be flat, it hardly raises its voice for a question, and it may blur a short word. Recordings by Haitian speakers replace it phrase by phrase as they come in: turn on <b>Play native speaker recordings</b> in Settings.</p>
-          <p class="muted small">Keys: <kbd>1</kbd> Again · <kbd>2</kbd> Good · <kbd>3</kbd> Easy · <kbd>N</kbd> next · <kbd>K</kbd> know it · <kbd>A</kbd> auto · <kbd>V</kbd> voice · <kbd>R</kbd> replay · <kbd>Space</kbd> pause · <kbd>Esc</kbd> end</p>
+          <p class="muted small">Keys: <kbd>1</kbd> Again · <kbd>2</kbd> Good · <kbd>3</kbd> Easy · <kbd>N</kbd> next · <kbd>K</kbd> know it · <kbd>A</kbd> auto · <kbd>V</kbd> voice · <kbd>R</kbd> replay · <kbd>⇧R</kbd> slow · <kbd>Space</kbd> pause · <kbd>Esc</kbd> end</p>
         </div>
         <p class="center small muted"><span id="appVersion"></span> · <button id="checkUpdate" class="link">Check for updates</button> <span id="updateStatus"></span></p>
       </div>
@@ -433,7 +453,9 @@
         <p class="links">
           <button id="knowLink" class="link">I know this</button>
           <button id="replay" class="link">Replay</button>
+          <button id="replaySlow" class="link" aria-label="Replay slowly">🐢 Slow</button>
           <button id="nextLink" class="link">Next ▸</button>
+          <button id="pauseLink" class="link phone-only">⏸ Pause</button>
         </p>
         <p id="count" class="muted small center"></p>
       </div>
@@ -498,19 +520,19 @@
     <div id="wordCardBody"></div>
   </div>
 
-  <script src="app/lang.js?v=5"></script>
-  <script src="app/course.js?v=5"></script>
-  <script src="app/dialogues.js?v=5"></script>
-  <script src="app/songs.js?v=5"></script>
-  <script src="app/letters.js?v=5"></script>
-  <script src="app/audio-manifest.js?v=5"></script>
-  <script src="app/audio-timing.js?v=5"></script>
-  <script src="app/audio-fixed.js?v=5"></script>
-  <script src="app/native-audio.js?v=5"></script>
-  <script src="app/etymology.js?v=5"></script>
-  <script src="app/lexicon.js?v=5"></script>
-  <script src="app/tones.js?v=5"></script>
-  <script src="app/drills.js?v=5"></script>
-  <script src="app/app.js?v=5"></script>
+  <script src="app/lang.js?v=6"></script>
+  <script src="app/course.js?v=6"></script>
+  <script src="app/dialogues.js?v=6"></script>
+  <script src="app/songs.js?v=6"></script>
+  <script src="app/letters.js?v=6"></script>
+  <script src="app/audio-manifest.js?v=6"></script>
+  <script src="app/audio-timing.js?v=6"></script>
+  <script src="app/audio-fixed.js?v=6"></script>
+  <script src="app/native-audio.js?v=6"></script>
+  <script src="app/etymology.js?v=6"></script>
+  <script src="app/lexicon.js?v=6"></script>
+  <script src="app/tones.js?v=6"></script>
+  <script src="app/drills.js?v=6"></script>
+  <script src="app/app.js?v=6"></script>
 </body>
 </html>
